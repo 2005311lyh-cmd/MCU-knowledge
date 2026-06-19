@@ -1,0 +1,19 @@
+# Obsidian 配置（含 workspace、插件、主题、热键等）
+.obsidian/
+
+# Syncthing 同步标记
+.stfolder/
+
+# Claude Code 本地配置（CLAUDE.md 是项目指令，应追踪）
+.claude/settings.local.json
+
+# 系统文件
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# 碎片整理临时目录
+碎片整理/
+
+# vscode配置文件
+.vscode
